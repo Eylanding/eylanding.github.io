@@ -64,8 +64,13 @@
             infamous) Riemann hypothesis. This function is predicted to only output a value of zero at negative multiples of 2, and for
             numbers in the form \(\frac{1}{2} + ti\) where \(i = \sqrt{-1}\), which is the value being passed into the Riemann Zeta
             function in the main equation.
+            </p><p>
             As you can see in the graph, the Riemann Zeta function is very chaotic (not using the formal definition) and varies wildly.
             Because the function is in the denominator, rhodot spikes massively at \(\zeta(t) = 0\)
+            </p><p>
+            At 1e600\(\rho\) you will unlock the Black Hole milesteon (BH). This snaps the value of \(t\) to the nearest zero, and decreases
+            \(\dot{t}\) to 0. Deciding when to activate the Black Hole such that you have high \(t\) and \(\zeta'\), is a major part of
+            RZ strategy
             </p>
 
             <h3>Equation breakdown</h3>
@@ -86,7 +91,7 @@
                 <tr><td>\(w_1\)    </td><td>Increases \(\dot{\delta}\) by 9%</td></tr>
                 <tr><td>\(w_2\)    </td><td>Increases \(\dot{\delta}\) by 2x</td></tr>
                 <tr><td>\(w_3\)    </td><td>Increases \(\dot{\delta}\) by 2x</td></tr>
-                <tr><td>\(b\)      </td><td>Hard to describe. Increases \(\dot{\rho}\) by a bit and \(\dot{\delta}\) by alot
+                <tr><td>\(b\)      </td><td>Hard to describe. Increases \(\dot{\rho}\) by 2x when not on a zero and \(\dot{\delta}\) by alot
                                         (2-4x depending on \(\zeta'\))</td></tr>
             </table>
 
@@ -105,12 +110,12 @@
             </table>
             <h4>RZd</h4>
             <table>
-                <tr><td>\(c_1\)    </td><td>When \(\frac{1}{6}\) of \(c_2\)     </td></tr>
-                <tr><td>\(c_2\)    </td><td style="color: green;">Always buy   </td></tr>
-                <tr><td>\(w_1\)    </td><td>When \(\frac{1}{6}\) of \(w_2\)     </td></tr>
-                <tr><td>\(w_2\)    </td><td style="color: green;">Always buy   </td></tr>
-                <tr><td>\(w_3\)    </td><td style="color: green;">Always buy   </td></tr>
-                <tr><td>\(b\)      </td><td style="color: green;">Always buy   </td></tr>
+                <tr><td>\(c_1\)    </td><td>When \(\frac{1}{6}\) of \(c_2\)                 </td></tr>
+                <tr><td>\(c_2\)    </td><td style="color: green;">Always buy              </td></tr>
+                <tr><td>\(w_1\)    </td><td>When \(\frac{1}{5}\) of \(\min(w_2, w_3)\) cost </td></tr>
+                <tr><td>\(w_2\)    </td><td style="color: green;">Always buy              </td></tr>
+                <tr><td>\(w_3\)    </td><td style="color: green;">Always buy              </td></tr>
+                <tr><td>\(b\)      </td><td style="color: green;">Always buy              </td></tr>
             </table>
             <p>If the strategy includes BH, set BH to auto-activate at the given t</p>
             <p>If the strategy includes values of \(c_{12}\), deactivate \(c_{12}\) when they have reached that level</p>
