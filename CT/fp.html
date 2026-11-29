@@ -53,10 +53,8 @@
 
 
             <h2>Fractal Patterns - FP</h2>
-            <p class="important">WARNING: THIS CUSTOM THEORY IS QUITE NEW. STRATEGIES MAY BE INCORRECT AND EVERYTHING IS SUBJECT TO CHANGE. DO NOT
-                TAKE WITH HIGH CONFIDENCE</p>
             <ul>
-                <li><b>Sim time to completion:</b> 103 days (theorised to be lower, sub 100)</li>
+                <li><b>Sim time to completion:</b> 97 days</li>
                 <li><b>Dev: </b> XLII</li>
                 <li><b>Milestone route:</b> 2 → 2/2 → 2/2/3 → 2/2/3/1 → 2/2/3/1/1 → 2/2/3/1/1/1</li>
                 <li><b>One sentence description:</b> TBA</li>
@@ -103,13 +101,17 @@
                 <tr><td>\(\dot{t}\)</td><td>Increases \(\dot{t}\) by 0.25 (max 1)</td></tr>
                 <tr><td>\(c_1\)    </td><td>Increases \(\dot{\rho}\) by ~5% but varies between a &lt1% increase and a >2x increase</1></td></tr>
                 <tr><td>\(c_2\)    </td><td>Increases \(\dot{\rho}\) by 2x</td></tr>
-                <tr><td>\(q_1\)    </td><td>Increases \(\dot{q}\) by... about 25%? Again, difficult to describe</td></tr>
+                <tr><td>\(q_1\)    </td><td>Increases \(\dot{q}\) by about 25% (TBA)</td></tr>
                 <tr><td>\(q_2\)    </td><td>Increases \(\dot{q}\) by 4x, except for early levels of \(q_2\)</td></tr>
-                <tr><td>\(r_1\)    </td><td>Increases \(\dot{r}\) by... about 10 - 20% Again again, this theory is complicated</td></tr>
-                <tr><td>\(n\)      </td><td>Hard to describe. n close to powers of 2 are strong</td></tr>
-                <tr><td>\(s\)      </td><td>Increases like everything by alot, even stronger then n</td></tr>
+                <tr><td>\(r_1\)    </td><td>Increases \(\dot{r}\) by about 10 - 20% (TBA)</td></tr>
+                <tr><td>\(n\)      </td><td>TBA</td></tr>
+                <tr><td>\(s\)      </td><td>TBA</td></tr>
             </table>
-            <p>So FP is complicated. This is because of something called <b>stepwise variables</b>. These are variables who's increase changes. A more in depth
+            <p>So FP is complicated. This is because of two things:</p>
+            <p>Firstly, the effect of n and s onthe equations is hard to model simply, because it depends on the growth of the fractals. Due to how this works, n
+            increases a lot when passing over a power of 2
+                
+            something called <b>stepwise variables</b>. These are variables who's increase changes. A more in depth
             description will be written soon, but for now you are just going to have to accept my random numbers. This is what causes the complexity in
             \(c_1\), \(q_1\), and \(r_1\). This isn't too hard to explain but might be a bit beyond the scope of these guides, as of now. Stepwise variables are
             actually in every theory but this guide has been stubbornly ignoring them up until now, where FP uses stepwise variables in a different way, making
@@ -123,6 +125,7 @@
             <p>Strategy in FP is mainly based around \(c_1\). Essentially, every 100 levels \(c_1\) get's a huge spike of power, but apart from those it is
             actually quite weak. Thus the best thing you can do is to actively buy \(c_1\). As you get more \(c_1\) it get weaker and weaker until you reach
             a multiple of 100, when it spikes in power and starts this cycle again.</p>
+            <h4>FPmodBurstC1</h4>
             <p>For \(c_1\) buying strats, take the lest 2 digits of \(c_1\)'s level. As \(c_1\) get's weaker as more of it gets bought the higher the value is the
             worse it is, but this resets every 100 levels. therefore, take the last 2 digits of \(c_1\)'s level and an indication of how weak it is. For manual
             buying, buy it at (last 2 digits of level) times less then \(min(c_2, q_2, n, s)\).</p>
@@ -156,17 +159,6 @@
                 idle time.</p>
             </div>
             <p>Approximately, the end of a publication at about 1e900, each swap should take about 4 hours. You can use that as an anchor to estimate other times</p>
-            <p>I have an alternate description which is more rigid</p>
-            <ol>
-                <li>Wait for a \(q_2\) or \(s\) purchase</li>
-                <li>Determine the ratio between \(\dot{rho}\) and the cost of your lowest doubling upgrade (Those listed as always buy on the strategy).<br/>
-                <i>for example, if \(\dot{\rho}\) is 1e100, and the lowest doubling upgrade is \(c_2\) for 1e102, the ratio is 100</i></li>
-                <li>Swap to s, and wait till the ratio of \(\dot{q}\) and \(q\) is 1 to 2 times the ratio determined earlier</li>
-                <li>Swap back out of s</li>
-                <li>Repeat</li>
-            </ol>
-            <p class="important">WARNING: This strategy is UNTESTED and may be very inefficient. Make sure to use common sense as well.</p>
-
         </div>
     </body>
 </html>
