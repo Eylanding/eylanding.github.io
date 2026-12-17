@@ -62,7 +62,6 @@
             </ul>
 
             <h3>MF Overview</h3>
-            <p class="important">Without reading this overview, a lot of the equations will seem completely random and nonsensical</p>
             <p>
                 MF is based around the Magnetic Field equations, the equations that govern the motion of a charged particle in the sinusoidal field. This theory
                 simulates the movement of a charged particle with mass \(m\) and charge \(q\) in a solenoid of infinite length with current \(I\) and a
@@ -106,7 +105,7 @@
                 $$v_x = [v_1v_2 \times 10^{-20}](t_s = 0)$$
                 This question determines that \(v_x = v_1v_2 \times 10^{-20}\). However, purchasing \(v_{12}\) will not have an immediate effect of \(v_x\) - instead
                 it will only update when you reset the particle, and reset \(t_s\).<br/>
-                As explained in the overview, this is because the \(v_i\) variables represent the initial conditions of the magneti field simulation, and thus have
+                As explained in the overview, this is because the \(v_i\) variables represent the initial conditions of the magnetic field simulation, and thus have
                 no effect until the simulation is reset
             </p>
             <p>
@@ -123,7 +122,7 @@
             </p>
             <p>With this knowledge, we can simplify the equations - although in doing so we must abstract away from the physical representation</p>
             <blockquote>$$\dot{\rho} = Cc_1c_2\omega^{4.1}x^{3.2}v^{1.3}$$</blockquote>
-            <blockquote>$$\omega = 4\pi \times 1.602e-23 \times I\delta$$</blockquote>
+            <blockquote>$$\omega = (2.013e-22)I\delta$$</blockquote>
             <blockquote>$$\dot{I} = \frac{a_1}{400}(10^{-15} - \frac{I}{a_2})$$</blockquote>
             <blockquote>$$\dot{x} = v_1v_2(t_s = 0)$$</blockquote>
             <blockquote>$$v = \sqrt{v_1^2v_2^2 + v_3^2v_4^2}(t_s = 0)$$</blockquote>
@@ -152,7 +151,7 @@
                 often, lest you never let \(t_s\) build, but you also do not want to reset to rarely, and lose out on higher \(v_{1234}\).
             </p>
             <p>
-                No hard and fast strategy has been proven best, and many people do their own way, but I recommend the strategy made by d4Nf6Bg51-0:
+                No hard and fast strategy has been proven best, and many people do their own way, but I recommend the strategy:
                 (No names have been assigned as of yet)
             </p>
             <h4>MF Strat 1</h4>
@@ -163,25 +162,20 @@
                     <li>next \(v_2\) level costs less then 1e3 less then next \(v_4\) level, and you can afford 1x \(v_2\) and 1x \(v_4\)</li>
                 </ul>
                 Purchase the given amounts of \(v_{24}\) and enough \(v_{13}\) so that the next upgrades cost more then the \(v_{24}\) upgrade costs
-            </p>
-            <h4>Alt: MF Strat 2</h4>
-            <p>
-                Purchase \(v_{1234}\) and reset when:
-                <ul>
-                    <li>next \(v_2\) level costs 1e3 or more less then next \(v_4\) level,  and you can afford 1x \(v_2\)</li>
-                    <li>next \(v_2\) level costs less then 1e3 less then next \(v_4\) level, and you can afford 1x \(v_2\) and 1x \(v_4\)</li>
-                </ul>
+                Credit d4Nf6Bg51-0
             </p>
 
-            <p>For variable purchasing, you should follow simple doubling strats</p>
+            <p>For variable purchasing, you should follow simple doubling strats, with minor edits due to the nature of I</p>
             <h4>MFd</h4>
             <table>
-                <tr><td>\(c_1\)    </td><td>                        Cost is 10x less then \(min(c_2, a_2)\)</td></tr>
-                <tr><td>\(c_2\)    </td><td style="color: green;">Always buy                             </td></tr>
-                <tr><td>\(\delta\) </td><td>                        Cost is 2x less then \(min(c_2, a_2)\) </td></tr>
-                <tr><td>\(a_1\)    </td><td>                        Cost is 10x less then \(min(c_2, a_2)\)</td></tr>
-                <tr><td>\(a_2\)    </td><td style="color: green;">Always buy                             </td></tr>
+                <tr><td>\(c_1\)    </td><td>                        Cost is 10x less then \(min(c_2, a_2)\)                                </td></tr>
+                <tr><td>\(c_2\)    </td><td style="color: green;">Always buy                                                             </td></tr>
+                <tr><td>\(\delta\) </td><td>                        Cost is 2x less then \(min(c_2, a_2)\)                                 </td></tr>
+                <tr><td>\(a_1\)    </td><td>                        Cost is 10x less then \(min(c_2, a_2)\) OR \(I &lt \frac{1}{2}I_{cap}\)</td></tr>
+                <tr><td>\(a_2\)    </td><td style="color: green;">Always buy                                                             </td></tr>
             </table>
+            <p><i>Note: The theory simulator offers 3 different doubling strats, d1, d2, and d3. This d is a generic one. I estimate on the order of 5% losses compared
+            to sim</i></p>
 
 
         </div>
