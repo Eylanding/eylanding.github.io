@@ -51,10 +51,6 @@
                 out the discord server and ask.
             </i></p>
 
-            <p class="important">Since it was started before the official BaP guide was written, this guide is not yet simplified. Should still be understandable
-                though, it might just need a bit more effort to read. 
-            </p>
-
             <p><i>Thanks to Mathis S for help with this guide</i></p>
 
             <h2>Basel Problem - BaP</h2>
@@ -92,7 +88,7 @@
             <p>Where \(C\) is a number based on your level of milestone 4</p>
             <p>
                 Pre-Milestone 1 & 2 the equations should be straight forward. Note that \(c_1\) here is practically pointless, as after only a few upgrade of \(c_1\)
-                you will have reached very near \(\frac{pi^2}{6}\), and no more upgrades will help. From now on, only the post 2 milestones will be discussed
+                you will have reached very near \(\frac{\pi^2}{6}\), and no more upgrades will help. From now on, only the post 2 milestones will be discussed
             </p>
             <p>
                 These equations can be quite abstracted away from what is actually happening (which is quite simple), as they combine many lines into few for
@@ -118,8 +114,9 @@
                 Thus, we can see that the \(\dot{r}\) equation is actually the SAME as the equation for the difference between the first \(c_1\) terms of the
                 basil series and what it converges too, that is \(\frac{\pi^2}{6}\), so one can conclude that increasing \(c_1\) will increase \(\dot{r}\) linearly
             </p>
-            <p>
-                As an interesting consequence, \(\dot{r} = c_1\) is not a bad approximation
+            <p class="important">
+                <b>As an interesting consequence, \(\dot{r} = kc_1\) is true in the limit, and in fact, here \(k=1\) so we have:</b>
+                $$\boxed{\dot{r} = c_1}$$
             </p>
             <h4>The \(\dot{q}_i\) equations</h4>
             <blockquote>$$\dot{q_i} = c_{i+1}q_{i+1}, 1 \leq i \leq C$$</blockquote>
@@ -158,19 +155,32 @@
 
 
             <h3>Strategy</h3>
+            <h4>BaPMS</h4>
             <p>
-                Being very T2 like, the best strategy is BaP is often autobuy all with some MS. The a milestones increase \(\dot{\rho}\) and the q milestones give
+                Being very T2 like, the best strategy is BaP is often autobuy all with some MS. The \(a\) milestones increase \(\dot{\rho}\) and the q milestones give
                 you a new layer of q. For milestone swapping, you want to swap into the \(q_i\) milestone, and wait for \(q_i\) and \(q_{i-1}\) to increase for
                 a while, before swapping back into \(a\) milestones. As there are large gaps between \(c_i\) upgrades for later i (3/4+), you will generally only
                 need to do this swap few or one time per pub. Furthermore, the waiting times are much longer. Whilst T2 has cycles of 50s, BaP will have cycles
                 measured in hours. The exact best timing is unknown
             </p>
+            <h4>BaPMod</h4>
             <p>
-                Furthermore, BaP has Doubling Chasing and chasing \(c_1\) boosts. As \(c_1\) get's a huge x1024 boost every 64 levels, if you are close to a boost
-                (divide by 64 and find the remainder to determine how close you are. If you get something like 56 you are close) then you should autobuy \(c_1\) to
-                reach it. When you are not chasing a boost, you should buy \(c_1\) at \(c_1 \% 64 / 2\) less then other variables
+                \(c_1\) is a very unusual variable. It is a (1024, 64) stepwise variable. This means that it increases linearly (by a set difference) every time
+                you buy it, but this difference increases by a factor of 1024 every time you reach 64 levels (so \(64\rightarrow65\) is \(1024\times\) better than
+                \(63\rightarrow64\))
             </p>
-            <p>Go from Autobuy All to Never Buy Anything (full coast) at around 25x lower then you desired pub multi, which is 1e26 \(\rho\)</p>
+            <p>
+                This means that reaching each multiple of 64 is very important. Whenever the cumulative cost to reaching the next level that is 1 over a multiple
+                of 64 is less than twice the next cheapest purchase, you should <span style="color:green">Autobuy</span> \(c_1\) until you reach it.
+            </p>
+            <p>
+                In any other case, \(c_1\) gets weaker as you buy more levels (at a multiple of 64 the effect is huge! At 1 more, it doubles it. But at say 40
+                more, going from 40x to 41x isn't that important). Buy \(c_1\) when it is \(2x\) cheaper than the other variables, where \(x\) is the number of
+                levels above the nearest multiple of 64 \(c_1\) is (i.e. \(c_1\)'s level mod 64). For all other variables, <span style="color:green">Autobuy
+                All</span>
+            </p>
+            <h4>BapCoast</h4>
+            <p>Go from Autobuy All to Never Buy Anything (full coast) at around 25x lower then you desired pub multi, which is around 1e26 \(\rho\)</p>
 
         </div>
     </body>
