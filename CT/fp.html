@@ -125,14 +125,13 @@
             <p>Strategy in FP is mainly based around \(c_1\). Essentially, every 100 levels \(c_1\) get's a huge spike of power, but apart from those it is
             actually quite weak. Thus the best thing you can do is to actively buy \(c_1\). As you get more \(c_1\) it get weaker and weaker until you reach
             a multiple of 100, when it spikes in power and starts this cycle again.</p>
-            <h4>FPmodBurstC1</h4>
+            <h4>FPModBurstC1</h4>
             <p>For \(c_1\) buying strats, take the lest 2 digits of \(c_1\)'s level. As \(c_1\) get's weaker as more of it gets bought the higher the value is the
             worse it is, but this resets every 100 levels. therefore, take the last 2 digits of \(c_1\)'s level and an indication of how weak it is. For manual
             buying, buy it at (last 2 digits of level) times less then \(min(c_2, q_2, n, s)\).</p>
             <p>For idle, autobuy \(c_1\) is quite bad, so once you reach a medium last 2 digits (Like 30), turn off autobuy and check in every hour to manual buy
             \(c_1\) to (last 2 digits of level) times less then \(min(c_2, q_2, n, s)\) and then go idle again. If \(c_1\) is close to resetting, like has a
             level of >90, you may want to turn on autobuy for \(c_1\) to hit the multiple of 100</p>
-            <h4>FPd</h4>
             <table>
                 <tr><td>\(\dot{t}\)</td><td style="color: green;">Always buy   </td></tr>
                 <tr><td>\(c_1\)    </td><td>See above</1></td></tr>
@@ -144,6 +143,7 @@
                 <tr><td>\(s\)      </td><td style="color: green;">Always buy   </td></tr>
             </table>
             <p><i>When 2 always buy variables are a similar cost, priority order is \(s > n \approx q_2 > c_2\).</i></p>
+            <h4>FPMS</h4>
             <p>Milestone swapping is an even bigger boost to progress then \(c_1\) manual buy and is about the most forced milestone swapping of any theory.
             The milestone that unlocks s can be detrimental to progress. For \(\dot{q}\), it is strictly beneficial, as the exponent goes from 7 to 7 + s, 
             making it stronger. However, for \(\dot{\rho}\), the exponent changes to 5 + s, making it weaker if s &lt 2, which it is before 1e950. Therefore,

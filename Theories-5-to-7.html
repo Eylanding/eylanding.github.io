@@ -43,6 +43,11 @@
                 optimal. Click <a href="https://exponential-idle-guides.netlify.app/">here</a> for a more polished, in-depth, and optimal guide.
             </i></p>
 
+            <p class="important">
+                The exponential idle community is currently undergoing a large theory strategy naming overhaul. This guide will always use the Systematic Names, and
+                the old names, which are still currently partially in use in the Main Guides and The Sim will be in parentheses
+            </p>
+
             <!--RUNDOWN-->
             <h2>Rundown</h2>
             <h3>Estimated time: </h3>
@@ -235,7 +240,7 @@
 
                     <p>After manual buying \(c_2\) there are different strategies for what you do after. This strategies are seperated by activity. T5AI is active,
                     T5 idle is (slightly confusingly) semi-idle, and T5 is idle</p>
-                    <h4>T5AI</h4>
+                    <h4>T5ManageQd (T5AI)</h4>
                     <table>
                         <tr><td>\(q_1\)</td><td>Buy at 15% of \(min(q_2 cost, c_2 cost, c_3 cost)\)                               </td></tr>
                         <tr><td>\(q_2\)</td><td style="color: green;">Always buy                                                </td></tr>
@@ -243,7 +248,7 @@
                         <tr><td>\(c_2\)</td><td style="color: green;">Always buy                                                </td></tr>
                         <tr><td>\(c_3\)</td><td style="color: green;">Always buy                                                </td></tr>
                     </table>
-                    <h4>T5Idle xexxx</h4>
+                    <h4>T5rcvA xexxx (T5Idle xexxx)</h4>
                     <table>
                         <tr><th>var    </th><th>Before xexxx \(\rho\)             </th><th>After xexxx \(\rho\)</th></tr>
                         <tr><td>\(q_1\)</td><td style="color: green;">Always buy</td><td style="color: green;">Always buy</td></tr>
@@ -310,8 +315,7 @@
 
                 <p><i>*note the before 1e7 you will have to buy \(c_{12}\) because you can't afford \(c_3\) </i></p>
                 <p><i>** note that before 1e25 you will have to buy \(c_3\) because you cannot afford \(c_4\) </i></p>
-                <p>There is a more difficult strategy pot 1e200 called T6AI. However to simplify, I have a strategy I call T6AInoMod (renamed) or T6C5dC12rcv using
-                descriptive names. Because it is not in the guide The sim will not recommend this strat, and people may not know it.</p>
+                <p>There is a more difficult strategy pot 1e200 called T6AI. However to simplify, I have a strategy I call T6C5dStopC12. Because it is not in the guide The sim will not recommend this strat, and people may not know it.</p>
                 <p>For the relevant idle strategy, simply autobuy all variables that are not listed as "Never Buy"</p>
 
                 <h4>T6C3d</h4>
@@ -359,7 +363,7 @@
                     <tr><td>\(c_5\)</td><td style="color: red;">Never buy                 </td></tr>
                 </table>
 
-                <h4>T6AInoMod / T6C5dC12rcv</h4>
+                <h4>T6C5dStopC12 (T6C5dC12rcv)</h4>
                 <table>
                     <tr><th>var    </th><th>Recovery                                        </th><th>Tau gain                                                  </th></tr>
                     <tr><td>\(q_1\)</td><td>Buy at 10x less then \(min(q_2 cost, c_2 cost)\)</td><td>Buy at 10x less then \(min(q_2 cost, r_2 cost, c_5 cost)\)</td></tr>
@@ -449,9 +453,9 @@
                     <li>1 - 1e25: T7C12d</li>
                     <li>1e25 - 1e75: T7C3d</li>
                     <li>1e75 - 1e110: T7C12d</li>
-                    <li>1e110 - 1e175 T7PlaySpqcey100</li>
-                    <li>1e175 - 1e250: T7PlaySpqcey10</li>
-                    <li>1e250 - 1e300: T7PlaySpqcey50</li>
+                    <li>1e110 - 1e175 T7NoC12d100 (T7PlaySpqcey100)</li>
+                    <li>1e175 - 1e250: T7NoC12d10 (T7PlaySpqcey10)</li>
+                    <li>1e250 - 1e300: T7NoC12d50 (T7PlaySpqcey50)</li>
                 </ul>
                 <h4>T7C12d</h4>
                 <table>
@@ -473,7 +477,7 @@
                     <tr><td>\(c_5\)</td><td style="color: red;">Never buy      </td></tr>
                     <tr><td>\(c_6\)</td><td style="color: red;">Never buy      </td></tr>
                 </table>
-                <h4>T7PlaySpqceyX</h4>
+                <h4>T7NoC12dX (T7PlaySpqceyX)</h4>
                 <table>
                     <tr><td>\(q_1\)</td><td>When \(\frac{1}{4}\) of \(c_6\) cost </td></tr>
                     <tr><td>\(c_1\)</td><td>When \(\frac{1}{4}\) of \(c_2\) cost </td></tr>
@@ -485,7 +489,7 @@
                 </table>
                 <p><i>Note that a higher X not only directly affects c2 buying but also indirectly affect c1 buying through c2</i></p>
                 <p>If there is no X, treat it as infinity, that is to use the following chart:</p>
-                <h4>T7PlaySpqcey</h4>
+                <h4>T7NoC12d (T7PlaySpqcey)</h4>
                 <table>
                     <tr><td>\(q_1\)</td><td>When \(\frac{1}{4}\) of \(c_6\) cost </td></tr>
                     <tr><td>\(c_1\)</td><td style="color: red;">Never buy      </td></tr>
@@ -495,7 +499,7 @@
                     <tr><td>\(c_5\)</td><td>When \(\frac{1}{4}\) of \(c_6\) cost </td></tr>
                     <tr><td>\(c_6\)</td><td style="color: green;">Always buy   </td></tr>
                 </table>
-                <p><i>Note that the corresponding idle strat to T7PlaySpqcey is called T7noC12 by the theory sim</i></p>
+                <p><i>Note that the corresponding idle strat to T7noC12dX (T7PlaySpqcey) is called T7noC12 by the theory sim</i></p>
 
             <!--POST T7-->
             <h2>Post T7 and T8 skip</h2>

@@ -143,7 +143,7 @@
             <p>
                 Follow one of the lower strategies whilst doing this strat
             </p>
-            <h4>FIdNoMod</h4>
+            <h4>FId</h4>
             <p>
                 FI is heavily effected by stepwise variables. The variable \(q_1\) has a step length of 21, meaning upgrade 21-22, 42-43 etc. are much stronger.
                 The variable n has a step length of 11. The <b>FId</b> strategy involves this. <b>FIdNoMod</b> is a simpler strategy that ignores this nuance.
@@ -157,7 +157,9 @@
                 <tr><td>\(m\)  </td><td style="color: green;">Always buy   </td></tr>
                 <tr><td>\(m\)  </td><td>Buy at \(\frac{1}{5}\) of \(min(q_2, K, m)\)</td></tr>
             </table>
-            <h4>FId</h4>
+            <h4>FIMod</h4>
+            <p>The symbol \(\%\) is the modulo operator. \(a \% b\) means to take the remainder of \(a\) when divided by \(b\), or how many levels above a multiple
+            of \(b\) it is</p>
             <table>
                 <tr><td>\(q_1\)</td><td>Buy at \(\frac{1}{1 + lvl \% 23}\) of \(min(q_2, K, m)\)</td></tr>
                 <tr><td>\(q_2\)</td><td style="color: green;">Always buy   </td></tr>
@@ -166,7 +168,7 @@
                 <tr><td>\(m\)  </td><td>Buy at \(\frac{1}{1 + lvl \% 11}\) of \(min(q_2, K, m)\)</td></tr>
             </table>
 
-            <h4>FIcoast</h4>
+            <h4>FICoast</h4>
             <p>FI has a coasting strategy where you turn of purchasing variables that dont directly grow \(\dot{\rho}\).</p>
             <p>To perform coasting, stop buying \(q_1\) about \(e1\) below the optimal publication \(\rho\). The last \(q_1\) you should purchase should cost about
             \(e2\) less than the optimal point.</p>
